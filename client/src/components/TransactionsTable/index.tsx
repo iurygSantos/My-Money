@@ -1,11 +1,8 @@
-/**
- * TransactionsTable — My Money
- * Tabela de transações com busca, listagem e paginação
- * Responsive: mobile-first design com cards em mobile
- */
 import { useState } from 'react';
 import { Search, ChevronRight, ChevronLeft } from 'lucide-react';
 import { formatCurrency, ITEMS_PER_PAGE, type Transaction } from '@/lib/data';
+
+import {DivTransactionsTable} from './styles';
 
 interface TransactionsTableProps {
   transactions: Transaction[];
@@ -39,7 +36,7 @@ export function TransactionsTable({ transactions }: TransactionsTableProps) {
   }
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 mt-8 sm:mt-10 pb-16">
+    <DivTransactionsTable>
       {/* Search bar */}
       <div className="flex flex-col sm:flex-row gap-2 sm:gap-3 mb-6">
         <input
@@ -57,7 +54,7 @@ export function TransactionsTable({ transactions }: TransactionsTableProps) {
         <button
           onClick={handleSearch}
           className="flex items-center justify-center gap-2 px-4 sm:px-5 py-2.5 sm:py-3 rounded text-sm font-medium transition-all duration-150 active:scale-95 whitespace-nowrap"
-          style={{ backgroundColor: '#29292e', color: '#00b37e', border: '1px solid #323238' }}
+          style={{ backgroundColor: '#29292e', color: '#00b37e', border: '1px solid #015F43' }}
           onMouseEnter={e => (e.currentTarget.style.backgroundColor = '#323238')}
           onMouseLeave={e => (e.currentTarget.style.backgroundColor = '#29292e')}
         >
@@ -204,6 +201,6 @@ export function TransactionsTable({ transactions }: TransactionsTableProps) {
           </button>
         </div>
       )}
-    </div>
+    </DivTransactionsTable>
   );
 }

@@ -1,9 +1,5 @@
-/**
- * SummaryCards — My Money
- * Three cards: Entradas (green), Saídas (red), Total (green bg)
- * Responsive: mobile-first design
- */
 import { formatCurrency } from '@/lib/data';
+import {DivCards} from './styles';
 
 interface SummaryCardsProps {
   totalIncome: number;
@@ -13,7 +9,7 @@ interface SummaryCardsProps {
 
 export function SummaryCards({ totalIncome, totalExpense, total }: SummaryCardsProps) {
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 -mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4">
+    <DivCards>
       {/* Entradas */}
       <div
         className="rounded p-4 sm:p-7 flex flex-col gap-3 sm:gap-4"
@@ -70,6 +66,6 @@ export function SummaryCards({ totalIncome, totalExpense, total }: SummaryCardsP
           {formatCurrency(total)}
         </span>
       </div>
-    </div>
+    </DivCards>
   );
 }

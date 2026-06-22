@@ -1,8 +1,4 @@
-/**
- * Home — My Money
- * Página principal: Header + SummaryCards + TransactionsTable + NewTransactionModal
- * Design: Dark Finance Dashboard, verde esmeralda #00b37e, fundo #121214
- */
+
 import { useState, useMemo } from 'react';
 import { Header } from '@/components/Header';
 import { SummaryCards } from '@/components/SummaryCards';
