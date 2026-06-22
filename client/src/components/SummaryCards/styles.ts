@@ -1,8 +1,9 @@
 import styled from 'styled-components';
 
 export const DivCards = styled.div`
-  max-width: 64rem;
-  margin-top: 2rem;
+  top: 10px;
+  max-width: 61rem;
+  /* margin-top: 2rem; */
   margin-left: auto;
   margin-right: auto;
   padding-left: 1rem;
@@ -12,6 +13,7 @@ export const DivCards = styled.div`
   grid-template-columns: 1fr;
   gap: 0.75rem;
   /* background-color: #323238; */
+  top:  5px;
 
   @media (min-width: 640px) {
     padding-left: 1.5rem;

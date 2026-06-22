@@ -1,18 +1,35 @@
 import styled from "styled-components";
 
 export const DivTransactionsTable = styled.div`
-    max-width: 64rem; 
-    margin-left: auto; /* mx-auto */
-    margin-right: auto;
-    padding-left: 1rem; /* px-4 */
-    padding-right: 1rem;
-    margin-top: 2rem; /* mt-8 */
-    padding-bottom: 4rem; /* pb-16 */
-    /* background-color: #323238; */
+    display: flex;
+    justify-content: center;
+    /* width: 100%; */
+    background-color: #323238;
 
     @media (min-width: 640px) {
-        padding-left: 1.5rem; /* sm:px-6 */
+        padding-left: 1.5rem; 
         padding-right: 1.5rem;
-        margin-top: 2.5rem; /* sm:mt-10 */
+        margin-top: 2.5rem; 
     }
 `
+
+export const ContainerTransactions = styled.div`
+    width: 61rem;
+    margin-top: 2rem;
+    padding-bottom: 2rem; 
+
+`;
+
+export const DivForm = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    width: 100%;
+
+    @media (min-width: 640px) {
+        flex-direction: row;
+        gap: 0.75rem;
+    }
+`;
+

@@ -1,4 +1,6 @@
-import logoUrl from '../assets/logoHeader.svg';
+import logoUrl from '../../assets/logoHeader.svg';
+
+import {ContainerHeader, DivButton} from './styles';
 
 interface HeaderProps {
   onNewTransaction: () => void;
@@ -6,11 +8,8 @@ interface HeaderProps {
 
 export function Header({ onNewTransaction }: HeaderProps) {
   return (
-    <header
-      style={{ backgroundColor: '#121214', marginBottom: '3rem' }}
-      className="w-full py-4 sm:py-5 px-4 sm:px-6"
-    >
-      <div className="max-w-5xl mx-auto flex items-center justify-between">
+    <ContainerHeader>
+      <DivButton>
         {/* Logo */}
         <div className="flex items-center gap-2 sm:gap-3">
           
@@ -34,7 +33,7 @@ export function Header({ onNewTransaction }: HeaderProps) {
         >
           Nova transação
         </button>
-      </div>
-    </header>
+      </DivButton>
+    </ContainerHeader>
   );
 }
